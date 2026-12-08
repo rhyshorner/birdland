@@ -28,3 +28,8 @@ The owner recalls that third-party materials came from free, publicly available 
 ## Family artwork
 
 [ARTWORK_PERMISSIONS.md](../ARTWORK_PERMISSIONS.md) records the approved reserved-copyright permission and creator credit. It does not license third-party artwork or images of uncertain authorship.
+
+
+## Owner publication decision — 9 December 2026
+
+The owner explicitly authorised public publication of this original-asset candidate, retaining every artwork and asset and superseding the proposed replacement work. The owner acknowledges the outstanding unverified third-party redistribution permissions and accepts responsibility for addressing future licensing concerns. This records the owner's decision; it does not assert a third-party permission grant. The scoped MIT licence, family artwork permission and existing third-party terms remain unchanged. No replacement designs were installed.
