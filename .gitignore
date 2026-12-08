@@ -1,0 +1,33 @@
+# Unity import cache, build output and per-user data
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE-generated files. Keep .vsconfig for optional Visual Studio setup.
+/.vs/
+/ExportedObj/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.opendb
+/*.VC.db
+
+# Unity crash reports and OS metadata
+/sysinfo.txt
+/crash.dmp
+/Crash_*/
+.DS_Store
+Thumbs.db
+Desktop.ini
